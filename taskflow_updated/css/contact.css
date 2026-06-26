@@ -1,0 +1,198 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Josefin Sans',sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+/* NAVIGATION */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 10%;
+background:black;
+}
+
+.logo{
+font-size:2rem;
+color:white;
+}
+
+.logo span{
+color:#ED2F2F;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#39A8F3;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:100px 10%;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.2rem;
+color:#ddd;
+}
+
+/* CONTACT */
+
+.contact-container{
+display:flex;
+gap:60px;
+padding:80px 10%;
+align-items:flex-start;
+}
+
+.contact-info{
+flex:1;
+}
+
+.contact-info h2{
+color:#ED2F2F;
+margin-bottom:30px;
+font-size:2rem;
+}
+
+.info-card{
+display:flex;
+align-items:center;
+gap:20px;
+background:#222;
+padding:25px;
+border-radius:15px;
+margin-bottom:20px;
+}
+
+.info-card i{
+font-size:2rem;
+color:#ED2F2F;
+}
+
+.contact-form{
+flex:1;
+background:white;
+padding:40px;
+border-radius:20px;
+color:black;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.contact-form h2{
+margin-bottom:25px;
+text-align:center;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+}
+
+.contact-form button{
+width:100%;
+padding:15px;
+background:#ED2F2F;
+color:white;
+border:none;
+border-radius:30px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+.contact-form button:hover{
+background:black;
+}
+
+/* MAP */
+
+.map{
+padding:80px 10%;
+background:#f5f5f5;
+text-align:center;
+color:black;
+}
+
+.map h2{
+font-size:2.5rem;
+margin-bottom:40px;
+}
+
+.map iframe{
+width:100%;
+height:450px;
+border:none;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+padding:30px;
+text-align:center;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.contact-container{
+flex-direction:column;
+}
+
+.hero h1{
+font-size:2.8rem;
+}
+
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | TaskFlow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+    <body>
+
+    <nav>
+
+        <h2 class="logo">
+        Here<span>Go</span>
+        </h2>
+
+        <ul>
+
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <section class="auth-page">
+
+        <div class="auth-card">
+
+            <h1>Welcome Back</h1>
+
+            <p>Login to continue managing your tasks.</p>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" placeholder="Email" required>
+                </div>
+
+            <div class="input-group">
+
+                <i class="fas fa-lock"></i>
+
+                <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required>
+
+                <i class="fas fa-eye toggle-password"></i>
+
+            </div>
+
+            <button type="submit">Login</button>
+            <p id="message"></p>
+
+            </form>
+
+            <p class="switch-page">Don't have an account?<a href="register.html"> Register</a></p>
+        </div>
+
+    </section>
+
+    <script src="js/login.js"></script>
+
+    </body>
+
+</html>

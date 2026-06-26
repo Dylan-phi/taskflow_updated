@@ -1,0 +1,426 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Josefin Sans',sans-serif;
+}
+
+body{
+    min-height:100vh;
+}
+
+.hero{
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.75),
+    rgba(0,0,0,.75)
+    ),
+    url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1600');
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* NAVIGATION */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px 10%;
+    background:black;
+}
+
+.logo{
+    color:white;
+    font-size:32px;
+}
+
+.logo span{
+    color:#ED2F2F;
+}
+
+nav ul{
+    list-style:none;
+}
+
+nav ul li{
+    display:inline-block;
+    margin:0 15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#39A8F3;
+}
+
+.nav-btn{
+    text-decoration:none;
+    color:white;
+    background:#ED2F2F;
+    padding:12px 25px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.nav-btn:hover{
+    background:white;
+    color:black;
+}
+
+/* HEADER */
+
+header{
+    text-align:center;
+    color:white;
+    padding:70px 20px 40px;
+}
+
+header h1{
+    font-size:4rem;
+}
+
+header h3{
+    margin-top:10px;
+    color:#ddd;
+    font-weight:300;
+}
+
+/* STATS */
+
+.stats{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    margin-bottom:50px;
+}
+
+.stat-box{
+    background:white;
+    width:220px;
+    text-align:center;
+    padding:25px;
+    border-radius:15px;
+}
+
+.stat-box i{
+    color:#ED2F2F;
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.stat-box h2{
+    font-size:2rem;
+}
+
+.stat-box p{
+    color:#555;
+}
+
+/* MAIN */
+
+main{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:30px;
+
+    padding-bottom:50px;
+}
+
+/* FORM */
+
+#task-form{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+}
+
+#task-form h2{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+#task-form label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+#task-form input,
+#task-form textarea,
+#task-form select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+#task-form textarea{
+    min-height:100px;
+}
+
+#task-form button{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+    background:#ED2F2F;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#task-form button:hover{
+    background:black;
+}
+
+/* TASK LIST */
+
+#task-list{
+    list-style:none;
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* TASK CARDS */
+
+.task{
+    background:white;
+    border-left:6px solid #ED2F2F;
+    padding:20px;
+    border-radius:12px;
+}
+
+.task h3{
+    margin-bottom:10px;
+}
+
+.task p{
+    margin-bottom:8px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    main{
+        grid-template-columns:1fr;
+    }
+
+    header h1{
+        font-size:2.5rem;
+    }
+
+    .stats{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+
+#task-list li{
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    position:relative;
+}
+
+#task-list button{
+    width:auto;
+    padding:8px 15px;
+    margin-right:5px;
+    margin-top:10px;
+}
+
+#task-list{
+    padding-top:0;
+}
+
+.priority-badge{
+    display:inline-block;
+    padding:8px 14px;
+    border-radius:20px;
+    color:white;
+    font-size:0.8rem;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.priority-high{
+    background:#ef4444;
+}
+
+.priority-medium{
+    background:#f59e0b;
+}
+
+.priority-low{
+    background:#22c55e;
+}
+
+.task-high{
+    border-left:8px solid #ef4444;
+}
+
+.task-medium{
+    border-left:8px solid #f59e0b;
+}
+
+.task-low{
+    border-left:8px solid #22c55e;
+}
+
+.hero{
+    min-height:auto;
+}
+
+main{
+    align-items:start;
+}
+
+.status-done{
+    color:#22c55e;
+    font-weight:bold;
+}
+
+.status-pending{
+    color:#ef4444;
+    font-weight:bold;
+}
+
+.status-in-progress{
+    color:#f59e0b;
+    font-weight:bold;
+}
+
+/* ========================= */
+/* AUTHENTICATION PAGES */
+/* ========================= */
+
+.auth-page{
+    min-height:calc(100vh - 90px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+
+    background:
+
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+
+    url("../images/932.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.auth-card{
+    width:430px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+    text-align:center;
+}
+
+.auth-card h1{
+    color:#ED2F2F;
+    margin-bottom:10px;
+}
+
+.auth-card p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.input-group{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-group input{
+    width:100%;
+    padding:15px 45px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+}
+
+.input-group input:focus{
+    border-color:#ED2F2F;
+}
+
+.input-group i:first-child{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#ED2F2F;
+}
+
+.toggle-password{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:#999;
+}
+
+.auth-card button{
+    width:100%;
+    padding:15px;
+    background:#ED2F2F;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.auth-card button:hover{
+    background:black;
+}
+
+.switch-page{
+    margin-top:20px;
+}
+
+.switch-page a{
+    color:#ED2F2F;
+    text-decoration:none;
+    font-weight:bold;
+
+}
+
+#message{
+    margin-top:15px;
+    font-weight:bold;
+}
